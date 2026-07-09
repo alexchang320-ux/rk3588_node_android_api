@@ -12,3 +12,5 @@ function add(a, b) {
 }
 
 console.log("3 + 5 =", add(3, 5));
+
+console.log("This line was added after my first GitHub push.");
