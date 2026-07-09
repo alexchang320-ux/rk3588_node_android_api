@@ -22,6 +22,25 @@ app.get("/api/message", (req, res) => {
     });
 });
 
+app.get("/api/races", (req, res) => {
+    res.json([
+        {
+            id: 1,
+            name: "Challenge Taiwan 226",
+            distance: "226K",
+            location: "Taitung",
+            country: "Taiwan"
+        },
+        {
+            id: 2,
+            name: "LAVA Triathlon",
+            distance: "226K",
+            location: "Taiwan",
+            country: "Taiwan"
+        }
+    ]);
+});
+
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on http://0.0.0.0:${PORT}`);
 });
