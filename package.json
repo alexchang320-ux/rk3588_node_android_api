@@ -1,0 +1,23 @@
+{
+  "name": "hello_github_js",
+  "version": "1.0.0",
+  "description": "這是我在 RK3588 上練習 GitHub、JavaScript、Android API 的專案。",
+  "main": "hello.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexchang320-ux/hello_github_js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alexchang320-ux/hello_github_js/issues"
+  },
+  "homepage": "https://github.com/alexchang320-ux/hello_github_js#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
